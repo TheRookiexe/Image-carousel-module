@@ -1,0 +1,30 @@
+{
+  "name": "@therookiexe/image-carousel",
+  "version": "1.0.0",
+  "description": "A lightweight, responsive image carousel with autoplay and navigation dots.",
+  "main": "dist/bundle.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheRookiexe/Image-carousel-module.git"
+  },
+  "keywords": ["carousel", "slider", "image", "module", "webpack"],
+  "author": "Kishan Kumar Mishra",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TheRookiexe/Image-carousel-module/issues"
+  },
+  "homepage": "https://github.com/TheRookiexe/Image-carousel-module#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
